@@ -1,0 +1,18 @@
+{
+  "name": "Seifelden Mohammed | Executive Portfolio",
+  "short_name": "Seifelden M.",
+  "description": "Omnichannel Growth & Marketing Executive Portfolio (CMO-Track)",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#08090c",
+  "theme_color": "#10b981",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "WhatsApp Image 2026-06-02 at 5.01.03 PM.jpeg",
+      "sizes": "192x192 512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

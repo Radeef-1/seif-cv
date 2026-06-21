@@ -1,0 +1,5 @@
+﻿node_modules/
+agent-skills-main/
+.agents/
+index_broken.html
+*.log
